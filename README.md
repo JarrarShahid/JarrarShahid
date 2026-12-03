@@ -1,370 +1,242 @@
+&#x20;\<div align="center">
 
-<!-- ==================== HEADER ==================== -->
+\<img src="[https://capsule-render.vercel.app/api?type=venom&height=230&color=0:0f172a,50:312e81,100:06b6d4&text=JARRAR%20SHAHID&fontColor=ffffff&fontSize=55&fontAlignY=45&animation=fadeIn&stroke=06b6d4&strokeWidth=1](https://capsule-render.vercel.app/api?type=venom\&height=230\&color=0:0f172a,50:312e81,100:06b6d4\&text=JARRAR%20SHAHID\&fontColor=ffffff\&fontSize=55\&fontAlignY=45\&animation=fadeIn\&stroke=06b6d4\&strokeWidth=1)" width="100%" />
 
-<div align="center">
+\<a href="[https://readme-typing-svg.demolab.com](https://readme-typing-svg.demolab.com)">
+\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=AI+%26+Backend+Engineer;Building+Systems%2C+Not+Just+Prototypes;Agentic+AI+%7C+LLM+Infrastructure;Multi-Agent+Systems+%7C+Real-Time+AI;Python+%7C+FastAPI+%7C+Cloud+Engineering](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=600\&size=19\&duration=3000\&pause=1000\&color=38BDF8\&center=true\&vCenter=true\&width=750\&lines=AI+%26+Backend+Engineer;Building+Systems%2C+Not+Just+Prototypes;Agentic+AI+%7C+LLM+Infrastructure;Multi-Agent+Systems+%7C+Real-Time+AI;Python+%7C+FastAPI+%7C+Cloud+Engineering)" alt="Typing SVG" />
+\</a>
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=250&color=0:0f172a,50:312e81,100:06b6d4&text=JARRAR%20SHAHID&fontColor=ffffff&fontSize=55&fontAlignY=45&animation=fadeIn&stroke=06b6d4&strokeWidth=1" width="100%" />
+\<br/>
 
-<a href="https://readme-typing-svg.demolab.com">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=AI-Focused+Backend+Engineer;Agentic+Systems+%7C+LLM+Infrastructure;Building+Production-Grade+AI+Systems;Self-Hosted+Inference+%7C+Multi-Agent+Orchestration;Python+%7C+FastAPI+%7C+Cloud+Engineering" alt="Typing SVG" />
-</a>
+\<a href="[https://github.com/JarrarShahid](https://github.com/JarrarShahid)">
+\<img src="[https://komarev.com/ghpvc/?username=JarrarShahid&label=VISITORS&color=0891b2&style=for-the-badge](https://komarev.com/ghpvc/?username=JarrarShahid\&label=VISITORS\&color=0891b2\&style=for-the-badge)" />
+\</a>
+\<a href="[https://github.com/JarrarShahid?tab=followers](https://github.com/JarrarShahid?tab=followers)">
+\<img src="[https://img.shields.io/github/followers/JarrarShahid?label=FOLLOWERS&style=for-the-badge&color=312e81&logo=github](https://img.shields.io/github/followers/JarrarShahid?label=FOLLOWERS\&style=for-the-badge\&color=312e81\&logo=github)" />
+\</a>
 
-<br/>
+\<br/>\<br/>
 
-<a href="https://github.com/JarrarShahid">
-  <img src="https://komarev.com/ghpvc/?username=JarrarShahid&label=PROFILE+VIEWS&color=0891b2&style=for-the-badge" alt="Profile Views"/>
-</a>
-<a href="https://github.com/JarrarShahid?tab=followers">
-  <img src="https://img.shields.io/github/followers/JarrarShahid?label=FOLLOWERS&style=for-the-badge&color=312e81&logo=github" alt="Followers"/>
-</a>
+**AI-Focused Backend Engineer · Karachi, Pakistan**
 
-</div>
+[Portfolio](https://jarrarshahid.netlify.app) · [LinkedIn](https://www.linkedin.com/in/jarrar-shahid-873503307/) · [Email](mailto\:jarrarshahid@gmail.com)
 
----
-
-<!-- ==================== ABOUT ==================== -->
-
-## `$ whoami`
-
-I'm an **AI-Focused Backend Engineer** specializing in production LLM infrastructure, self-hosted inference optimization, custom multi-agent orchestration, and real-time systems.
-
-I enjoy working at the intersection of backend engineering and applied AI — building systems that go beyond prototypes and solve actual engineering problems.
-
-- 🧠 Engineering production-grade LLM applications and agentic systems.
-- ⚡ Optimizing self-hosted inference through continuous batching, KV-cache isolation, and multi-GPU execution.
-- 🤖 Designing custom multi-agent architectures for infrastructure monitoring and automated root-cause analysis.
-- 🔊 Building real-time speech intelligence, audio processing, and conversational AI systems.
-- ☁️ Working with AWS, GCP, distributed backends, and cloud deployments.
-- 🎓 BS Software Engineering — University of Karachi (DCS-UBIT).
-
-<br/>
-
-<!-- ==================== CURRENT FOCUS ==================== -->
-
-## `$ current_focus`
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🤖 Agentic AI
-
-- Multi-agent orchestration
-- Autonomous investigation
-- Root-cause analysis
-- Tool-using AI agents
-- LLM application engineering
-
-</td>
-<td width="50%" valign="top">
-
-### ⚡ AI Infrastructure
-
-- Continuous batching
-- KV-cache optimization
-- Multi-GPU inference
-- Self-hosted LLMs
-- Real-time speech processing
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🏗️ Backend Engineering
-
-- Python & FastAPI
-- Node.js & NestJS
-- PostgreSQL & Redis
-- ClickHouse
-- WebSockets & APIs
-
-</td>
-<td width="50%" valign="top">
-
-### ☁️ Cloud & Systems
-
-- AWS & Google Cloud
-- Cloud infrastructure
-- Linux & systemd
-- Distributed systems
-- Production deployments
-
-</td>
-</tr>
-</table>
+\</div>
 
 ---
 
-<!-- ==================== FEATURED WORK ==================== -->
+## 👋 Hey, I'm Jarrar!
 
-## `$ ls ./featured_projects`
+I build AI-powered systems that have to work outside a notebook.
 
-### 🔭 Watchman — Multi-Agent Infrastructure Intelligence
+My work revolves around **LLM infrastructure, agentic architectures, backend engineering, and real-time AI systems**. From optimizing self-hosted inference to building multi-agent platforms that investigate infrastructure failures, I enjoy taking complicated engineering problems and turning them into working systems.
 
-A custom multi-agent infrastructure monitoring and root-cause analysis platform.
+I'm particularly interested in the engineering behind AI products: how models are served, how agents coordinate, how information flows, and what happens when things inevitably go wrong.
 
-- Built dedicated Watchman, Investigation, and Root-Cause Analysis agents.
-- Implemented a top-level orchestrator maintaining global system state.
-- Connected live infrastructure telemetry with automated investigation and alerting.
-- Designed the architecture for continuous monitoring and evidence-driven diagnosis.
-
-**Core technologies:** Python · Multi-Agent Systems · LLMs · Infrastructure Monitoring
+**Here's a look at what I've been building.**
 
 ---
 
-### 🎮 Emersys — Real-Time AI Commentary
+## 🚀 Things I've been building
 
-An AI-powered commentary system that transforms live game-state data into contextual commentary and synthesized audio.
+### 🔭 Watchman — Making infrastructure investigate itself
 
-- Developed a priority-driven director engine for real-time event evaluation.
-- Implemented speak, defer, and prioritization decisions for incoming events.
-- Integrated statistical analysis using global and in-game player data.
-- Built around real-time event processing and audio generation.
+What if monitoring didn't stop at telling you something broke, but actually investigated why?
 
-**Core technologies:** Python · LLMs · Real-Time Systems · Audio Processing
+That's the idea behind Watchman, a multi-agent infrastructure monitoring and root-cause analysis platform.
 
----
+I designed its core architecture around specialized agents:
 
-### 🔊 Offline Speech Intelligence
+- **Watchman Agent:** Collects infrastructure telemetry and identifies suspicious conditions.
+- **Investigation Agent:** Gathers supporting evidence and explores potential causes.
+- **Root Cause Analysis Agent:** Evaluates candidate explanations and potential fixes.
+- **Orchestrator:** Maintains global system state and coordinates the investigation lifecycle.
 
-An air-gapped speech-intelligence system designed for a secured environment.
+The interesting part isn't simply having multiple agents. It's building a system where telemetry, evidence, investigation and validated findings become part of a continuous learning loop.
 
-- Real-time transcription and translation.
-- Speaker diarization and audio processing.
-- RAG pipeline over historical call data.
-- Fully offline architecture without external API dependencies.
+**Some engineering results:**
 
-**Core technologies:** Whisper · Python · RAG · Chroma · PostgreSQL
+| Metric                    | Result                             |
+| :------------------------ | :--------------------------------- |
+| Host outage notification  | \~40 seconds                       |
+| Alert delivery p95        | \~44 seconds                       |
+| Test coverage             | 12 test-stack runs                 |
+| False-positive protection | Two-look server-clock confirmation |
 
----
+Also implemented clock-jump protection, delivery-stall suppression, and read-time outage correlation without introducing persistent state mutations.
 
-### ⚙️ AI Automation & Document Intelligence
-
-Backend automation systems built to transform unstructured inputs into actionable outputs.
-
-- Outbound calling automation with post-call action-item extraction.
-- Document intelligence for printed and handwritten documents.
-- Fine-tuned models for structured information extraction.
-- Automated data-to-presentation generation from uploaded files and live sources.
-
-**Core technologies:** Python · FastAPI · LLMs · Vision Models · Automation
+**Built with:** Python · Multi-Agent Systems · LLMs · Infrastructure Monitoring · Cloud Engineering
 
 ---
 
-<!-- ==================== TECH STACK ==================== -->
+### 🎮 Emersys — Giving AI a sense of timing
 
-## `$ tech_stack --all`
+Generating commentary is one problem. Knowing *when not to speak* is another.
 
-### Languages
+Emersys is a real-time AI commentary system that interprets live game-state events and turns them into contextual commentary and synthesized audio.
 
-<p>
-<img src="https://skillicons.dev/icons?i=python,js,ts,java,php,dart,sql&theme=dark" />
-</p>
+I designed its priority-driven director engine to make three decisions:
 
-### Backend & Frameworks
+- **Speak:** Deliver an event immediately.
+- **Defer:** Hold an event while something more important is happening.
+- **Stay silent:** Suppress events that don't deserve commentary.
 
-<p>
-<img src="https://skillicons.dev/icons?i=fastapi,nodejs,nestjs,express,laravel&theme=dark" />
-</p>
+The system has to handle incoming event bursts, interruptions and competing priorities without producing chaotic commentary.
 
-### AI / ML & LLM Engineering
+**Engineering highlights:**
 
-<p>
-<img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white"/>
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
-<img src="https://img.shields.io/badge/LangGraph-2563EB?style=for-the-badge&logo=langgraph&logoColor=white"/>
-<img src="https://img.shields.io/badge/RAG-0891B2?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Multi--Agent_Systems-7C3AED?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Whisper-74AA9C?style=for-the-badge&logo=openai&logoColor=white"/>
-<img src="https://img.shields.io/badge/ElevenLabs-000000?style=for-the-badge&logo=elevenlabs&logoColor=white"/>
-</p>
+- Tested sustained event processing at approximately **20 events/second**.
+- Completed a **6-hour live-pilot test** in a client facility.
+- Tested Nemotron-based processing on an 8-core CPU and NVIDIA RTX 5090 (32 GB).
+- Integrated real-time player statistics and in-game data feeds.
 
-### Databases & Data Infrastructure
-
-<p>
-<img src="https://skillicons.dev/icons?i=postgres,mysql,redis,sqlite,supabase&theme=dark"/>
-<img src="https://img.shields.io/badge/ClickHouse-FFCC01?style=for-the-badge&logo=clickhouse&logoColor=black"/>
-<img src="https://img.shields.io/badge/ChromaDB-5B21B6?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/pgvector-336791?style=for-the-badge"/>
-</p>
-
-### Cloud, DevOps & Tools
-
-<p>
-<img src="https://skillicons.dev/icons?i=aws,gcp,linux,docker,git,github,postman,figma&theme=dark"/>
-<img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white"/>
-</p>
+**Built with:** Python · Nemotron · LLMs · Real-Time Event Processing · Audio Synthesis
 
 ---
 
-<!-- ==================== EXPERIENCE ==================== -->
+### 🔊 Offline Speech Intelligence — AI without the cloud
 
-## `$ cat experience.log`
+Not every AI system can depend on an external API.
 
-| Role | Organization | Period |
-|:---|:---|:---|
-| AI & Backend Developer | Virtuosoft | Dec 2025 – Present |
-| AI Engineer (Part-Time / Contract) | Emersys | Aug 2026 – Present |
-| Trainee Software Engineer | Codesy Consulting | Aug 2025 – Oct 2025 |
-| Software Engineering Intern | Codesy Consulting | May 2025 – Jul 2025 |
+I worked on an air-gapped speech-intelligence platform designed for a secured environment, where data must remain inside the deployment infrastructure.
 
-<br/>
+The system brings together:
 
+- Local Whisper large-v3 transcription.
+- Speech translation and speaker diarization.
+- Historical call retrieval through a RAG pipeline.
+- Suspicious-word detection and automated analysis.
+- Local inference without external API dependencies.
 
-<!-- ==================== ENGINEERING IMPACT ==================== -->
+The engineering challenge here was bringing multiple AI capabilities together while respecting the constraints of an offline environment.
 
-## `$ engineering_impact`
-
-<div align="center">
-
-<table>
-<tr>
-<td align="center" width="25%">
-<h2>~40s</h2>
-<strong>Alert Delivery</strong>
-<br/>
-<sub>Watchman · Bell, Slack & Email</sub>
-</td>
-<td align="center" width="25%">
-<h2>~44s</h2>
-<strong>p95 Latency</strong>
-<br/>
-<sub>Watchman · 12 test runs</sub>
-</td>
-<td align="center" width="25%">
-<h2>14×</h2>
-<strong>Less DB Write Volume</strong>
-<br/>
-<sub>Watchman · 325 KB → 24 KB</sub>
-</td>
-<td align="center" width="25%">
-<h2>20/s</h2>
-<strong>Event Throughput</strong>
-<br/>
-<sub>Emersys · Live pilot testing</sub>
-</td>
-</tr>
-</table>
-
-</div>
-
-### 🔭 Watchman — Agentic Infrastructure Monitoring
-
-- **~40-second alert delivery:** Host outage notifications delivered to the application bell, Slack, and email.
-- **~44-second p95:** Measured alert-delivery latency across 12 test-stack runs.
-- **14× reduction in database writes:** Reduced detector PostgreSQL write volume from approximately 325 KB to 24 KB per pass.
-- **False-positive prevention:** Implemented two-look server-clock confirmation and fixed a clock-jump detection issue.
-- **Fleet-level resilience:** A simulated 40-second delivery stall was suppressed without triggering a false outage alert.
-- **100+ dashboard widgets:** Built the frontend monitoring and visualization layer.
-
-### 🎮 Emersys — Real-Time AI Commentary
-
-- **20 events/second:** Tested real-time game-state event processing under continuous incoming event traffic.
-- **6-hour client-facility test:** Evaluated the commentary system in a live pilot environment.
-- **Priority-driven orchestration:** Implemented speak, defer, and suppress decisions for competing commentary events.
-- **GPU-accelerated inference:** Tested Nemotron on an 8-core CPU and NVIDIA RTX 5090 (32 GB).
-- **Interruption handling:** Designed event prioritization to prevent lower-priority commentary from overriding important moments.
-
-### 🔊 Offline Speech Intelligence
-
-- **Air-gapped deployment:** Designed an offline speech-intelligence platform with no external inference API dependency.
-- **Local transcription:** Integrated Whisper large-v3 for speech recognition.
-- **Speaker diarization:** Implemented speaker-aware audio processing for multi-speaker conversations.
-- **Historical call intelligence:** Connected transcription data to a RAG pipeline for contextual retrieval.
-- **Automated analysis:** Added suspicious-word detection and local AI processing workflows.
-
-### 📄 Document Intelligence & Automation
-
-- **Printed and handwritten documents:** Built extraction pipelines using fine-tuned vision/language models.
-- **Structured extraction:** Converted unstructured document content into machine-readable data.
-- **Three automation pipelines:** Delivered outbound calling, document intelligence, and automated presentation generation.
-- **End-to-end processing:** Connected input ingestion, AI processing, and structured output generation through backend services.
-
-### ⚡ RAG & Backend Optimization — Codesy Consulting
-
-- **62% lower query latency:** Reduced retrieval time from 40 seconds to 15 seconds through vector database migration and custom SQL optimization.
-- **1,000+ profiles processed:** Built candidate-matching and resume-processing workflows.
-- **Five structured filters:** Redesigned retrieval to support multiple filtering criteria.
-- **95% reported matching accuracy:** Based on client feedback and manual spot checks, rather than a formal evaluation benchmark.
-
+**Built with:** Python · Whisper · RAG · Chroma · PostgreSQL · Local Inference
 
 ---
 
+### 📄 Document Intelligence & AI Automation
 
-<!-- ==================== GITHUB ACTIVITY ==================== -->
+I also build systems that turn unstructured information into useful outputs.
 
-## `$ github_activity`
+Some of the backend automation systems I've worked on include:
 
-<div align="center">
+- **Document Intelligence:** Extracting structured information from printed and handwritten documents using fine-tuned models.
+- **Outbound Calling:** Automating calls and extracting actionable information after conversations.
+- **Presentation Generation:** Turning uploaded files or live data sources into complete slide decks.
 
-### Contribution Activity
+The common theme is connecting AI capabilities to actual business workflows rather than leaving them as isolated model demonstrations.
 
-<img src="https://raw.githubusercontent.com/JarrarShahid/JarrarShahid/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution snake animation"/>
-
-<br/>
-
-<a href="https://github.com/JarrarShahid?tab=repositories">
-<img src="https://img.shields.io/badge/Explore-Repositories-312e81?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="https://github.com/JarrarShahid?tab=overview">
-<img src="https://img.shields.io/badge/View-Contributions-0891b2?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</div>
+**Built with:** Python · FastAPI · Vision Models · LLMs · Automation
 
 ---
 
-<!-- ==================== EDUCATION ==================== -->
+### ⚡ RAG Engineering — From retrieval to relevance
 
-## `$ education`
+During my time at Codesy Consulting, I worked on candidate discovery and resume-matching systems.
 
-🎓 **Bachelor of Software Engineering**
+A particularly interesting challenge was improving retrieval performance without sacrificing relevance.
 
-University of Karachi — Department of Computer Science (UBIT)
+Some results:
 
-Expected Graduation: December 2027
+- Reduced query latency from **40 seconds to 15 seconds (62% improvement)** through vector database migration and custom SQL optimization.
+- Processed **1,000+ candidate profiles** through resume parsing and matching workflows.
+- Introduced five structured filtering criteria into retrieval.
+- Achieved **95% reported matching accuracy**, based on client feedback and manual spot checks.
 
-**Certifications:**
+**Built with:** Python · RAG · Vector Databases · SQL · PostgreSQL
+
+---
+
+## 🧰 My engineering toolkit
+
+I don't try to use every tool in existence. I prefer understanding the systems I'm building and choosing the right technology for the job.
+
+**Languages**
+
+\<p>
+\<img src="[https://skillicons.dev/icons?i=python,js,ts,java,php,dart&theme=dark](https://skillicons.dev/icons?i=python,js,ts,java,php,dart\&theme=dark)" />
+\</p>
+
+**Backend & APIs**
+
+\<p>
+\<img src="[https://skillicons.dev/icons?i=fastapi,nodejs,nestjs,express,laravel&theme=dark](https://skillicons.dev/icons?i=fastapi,nodejs,nestjs,express,laravel\&theme=dark)" />
+\</p>
+
+**AI & LLM Engineering**
+
+\<p> \<img src="[https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge\&logo=openai\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge\&logo=langchain\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/LangGraph-2563EB?style=for-the-badge&logo=langgraph&logoColor=white](https://img.shields.io/badge/LangGraph-2563EB?style=for-the-badge\&logo=langgraph\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/RAG-0891B2?style=for-the-badge](https://img.shields.io/badge/RAG-0891B2?style=for-the-badge)"/> \<img src="[https://img.shields.io/badge/Whisper-74AA9C?style=for-the-badge&logo=openai&logoColor=white](https://img.shields.io/badge/Whisper-74AA9C?style=for-the-badge\&logo=openai\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/ElevenLabs-000000?style=for-the-badge&logo=elevenlabs&logoColor=white](https://img.shields.io/badge/ElevenLabs-000000?style=for-the-badge\&logo=elevenlabs\&logoColor=white)"/> \</p>
+
+**Databases & Infrastructure**
+
+\<p> \<img src="[https://skillicons.dev/icons?i=postgres,mysql,redis,sqlite,supabase&theme=dark](https://skillicons.dev/icons?i=postgres,mysql,redis,sqlite,supabase\&theme=dark)"/> \<img src="[https://img.shields.io/badge/ClickHouse-FFCC01?style=for-the-badge&logo=clickhouse&logoColor=black](https://img.shields.io/badge/ClickHouse-FFCC01?style=for-the-badge\&logo=clickhouse\&logoColor=black)"/> \<img src="[https://img.shields.io/badge/ChromaDB-5B21B6?style=for-the-badge](https://img.shields.io/badge/ChromaDB-5B21B6?style=for-the-badge)"/> \<img src="[https://img.shields.io/badge/pgvector-336791?style=for-the-badge](https://img.shields.io/badge/pgvector-336791?style=for-the-badge)"/> \</p>
+
+**Cloud & Developer Tools**
+
+\<p>
+\<img src="[https://skillicons.dev/icons?i=aws,gcp,linux,docker,git,github,postman&theme=dark](https://skillicons.dev/icons?i=aws,gcp,linux,docker,git,github,postman\&theme=dark)"/>
+\</p>
+
+---
+
+## 💼 Where I've worked
+
+| Role                               | Organization      | Period              |
+| :--------------------------------- | :---------------- | :------------------ |
+| AI & Backend Developer             | Virtuosoft        | Dec 2025 – Present  |
+| AI Engineer (Part-Time / Contract) | Emersys           | Aug 2026 – Present  |
+| Trainee Software Engineer          | Codesy Consulting | Aug 2025 – Oct 2025 |
+| Software Engineering Intern        | Codesy Consulting | May 2025 – Jul 2025 |
+
+---
+
+## 🎓 A little about my background
+
+Currently pursuing a **Bachelor of Software Engineering at the University of Karachi (UBIT)**, expected December 2027.
+
+**Certifications**
+
 - Python Developer — DataCamp
 - Associate Python Developer — DataCamp
 
 ---
 
-<!-- ==================== CONNECT ==================== -->
+## 📈 My GitHub activity
 
-## `$ connect_with_me`
+I like building things, experimenting with new ideas, and occasionally going down engineering rabbit holes.
 
-<div align="center">
+\<div align="center">
 
-I'm always interested in discussing AI engineering, backend architecture, agentic systems, and interesting technical challenges.
+\<picture>
+&#x20; \<source media="(prefers-color-scheme: dark)" srcset="[https://raw.githubusercontent.com/JarrarShahid/JarrarShahid/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/JarrarShahid/JarrarShahid/output/github-contribution-grid-snake-dark.svg)" />
+&#x20; \<source media="(prefers-color-scheme: light)" srcset="[https://raw.githubusercontent.com/JarrarShahid/JarrarShahid/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/JarrarShahid/JarrarShahid/output/github-contribution-grid-snake.svg)" />
+&#x20; \<img alt="GitHub contribution snake animation" src="[https://raw.githubusercontent.com/JarrarShahid/JarrarShahid/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/JarrarShahid/JarrarShahid/output/github-contribution-grid-snake.svg)" width="100%" />
+\</picture>
 
-<a href="mailto:jarrarshahid@gmail.com">
-<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-<a href="https://www.linkedin.com/in/jarrar-shahid-873503307/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="https://github.com/JarrarShahid">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-<a href="https://jarrarshahid.netlify.app">
-<img src="https://img.shields.io/badge/Portfolio-06B6D4?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-</a>
+\<br/>
 
-<br/><br/>
+\<a href="[https://github.com/JarrarShahid?tab=repositories](https://github.com/JarrarShahid?tab=repositories)">
+\<img src="[https://img.shields.io/badge/EXPLORE_MY_REPOSITORIES-312e81?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/EXPLORE_MY_REPOSITORIES-312e81?style=for-the-badge\&logo=github\&logoColor=white)"/>
+\</a>
 
-### 🌐 Explore my work
+\</div>
 
-<a href="https://jarrarshahid.netlify.app">
-<img src="https://img.shields.io/badge/VISIT_MY_PORTFOLIO-312E81?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
+---
 
-<br/><br/>
+## 🤝 Let's talk engineering!
 
-*"Building systems that think, reason, and scale."*
+Have an interesting AI problem, a backend architecture challenge, or an idea that needs to be turned into an actual product?
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:312e81,100:06b6d4&height=120&section=footer" width="100%"/>
+I'd love to hear about it.
 
-</div>
+\<div align="center">
+
+\<a href="mailto\:jarrarshahid\@gmail.com"> \<img src="[https://img.shields.io/badge/EMAIL_ME-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/EMAIL_ME-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)"/> \</a> \<a href="[https://www.linkedin.com/in/jarrar-shahid-873503307/](https://www.linkedin.com/in/jarrar-shahid-873503307/)"> \<img src="[https://img.shields.io/badge/CONNECT_ON_LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/CONNECT_ON_LINKEDIN-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/> \</a> \<a href="[https://jarrarshahid.netlify.app](https://jarrarshahid.netlify.app)"> \<img src="[https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-06B6D4?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-06B6D4?style=for-the-badge\&logo=googlechrome\&logoColor=white)"/> \</a>
+
+\<br/>\<br/>
+
+**Thanks for stopping by!**
+
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:312e81,100:06b6d4&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0f172a,50:312e81,100:06b6d4\&height=120\&section=footer)" width="100%"/>
+
+\</div>
