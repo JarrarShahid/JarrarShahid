@@ -211,66 +211,106 @@ Backend automation systems built to transform unstructured inputs into actionabl
 
 <br/>
 
-### Some engineering outcomes
+
+<!-- ==================== ENGINEERING IMPACT ==================== -->
+
+## `$ engineering_impact`
 
 <div align="center">
 
 <table>
 <tr>
-<td align="center" width="33%">
-<h2>62%</h2>
-<strong>Query Latency Reduction</strong>
+<td align="center" width="25%">
+<h2>~40s</h2>
+<strong>Alert Delivery</strong>
 <br/>
-<sub>40s → 15s through RAG retrieval optimization</sub>
+<sub>Watchman · Bell, Slack & Email</sub>
 </td>
-<td align="center" width="33%">
-<h2>1,000+</h2>
-<strong>Profiles Processed</strong>
+<td align="center" width="25%">
+<h2>~44s</h2>
+<strong>p95 Latency</strong>
 <br/>
-<sub>Resume parsing and candidate matching</sub>
+<sub>Watchman · 12 test runs</sub>
 </td>
-<td align="center" width="33%">
-<h2>95%</h2>
-<strong>Matching Accuracy</strong>
+<td align="center" width="25%">
+<h2>14×</h2>
+<strong>Less DB Write Volume</strong>
 <br/>
-<sub>Reported candidate-matching accuracy</sub>
+<sub>Watchman · 325 KB → 24 KB</sub>
+</td>
+<td align="center" width="25%">
+<h2>20/s</h2>
+<strong>Event Throughput</strong>
+<br/>
+<sub>Emersys · Live pilot testing</sub>
 </td>
 </tr>
 </table>
 
 </div>
 
+### 🔭 Watchman — Agentic Infrastructure Monitoring
+
+- **~40-second alert delivery:** Host outage notifications delivered to the application bell, Slack, and email.
+- **~44-second p95:** Measured alert-delivery latency across 12 test-stack runs.
+- **14× reduction in database writes:** Reduced detector PostgreSQL write volume from approximately 325 KB to 24 KB per pass.
+- **False-positive prevention:** Implemented two-look server-clock confirmation and fixed a clock-jump detection issue.
+- **Fleet-level resilience:** A simulated 40-second delivery stall was suppressed without triggering a false outage alert.
+- **100+ dashboard widgets:** Built the frontend monitoring and visualization layer.
+
+### 🎮 Emersys — Real-Time AI Commentary
+
+- **20 events/second:** Tested real-time game-state event processing under continuous incoming event traffic.
+- **6-hour client-facility test:** Evaluated the commentary system in a live pilot environment.
+- **Priority-driven orchestration:** Implemented speak, defer, and suppress decisions for competing commentary events.
+- **GPU-accelerated inference:** Tested Nemotron on an 8-core CPU and NVIDIA RTX 5090 (32 GB).
+- **Interruption handling:** Designed event prioritization to prevent lower-priority commentary from overriding important moments.
+
+### 🔊 Offline Speech Intelligence
+
+- **Air-gapped deployment:** Designed an offline speech-intelligence platform with no external inference API dependency.
+- **Local transcription:** Integrated Whisper large-v3 for speech recognition.
+- **Speaker diarization:** Implemented speaker-aware audio processing for multi-speaker conversations.
+- **Historical call intelligence:** Connected transcription data to a RAG pipeline for contextual retrieval.
+- **Automated analysis:** Added suspicious-word detection and local AI processing workflows.
+
+### 📄 Document Intelligence & Automation
+
+- **Printed and handwritten documents:** Built extraction pipelines using fine-tuned vision/language models.
+- **Structured extraction:** Converted unstructured document content into machine-readable data.
+- **Three automation pipelines:** Delivered outbound calling, document intelligence, and automated presentation generation.
+- **End-to-end processing:** Connected input ingestion, AI processing, and structured output generation through backend services.
+
+### ⚡ RAG & Backend Optimization — Codesy Consulting
+
+- **62% lower query latency:** Reduced retrieval time from 40 seconds to 15 seconds through vector database migration and custom SQL optimization.
+- **1,000+ profiles processed:** Built candidate-matching and resume-processing workflows.
+- **Five structured filters:** Redesigned retrieval to support multiple filtering criteria.
+- **95% reported matching accuracy:** Based on client feedback and manual spot checks, rather than a formal evaluation benchmark.
+
+
 ---
 
-<!-- ==================== GITHUB STATISTICS ==================== -->
 
-## `$ github --stats`
+<!-- ==================== GITHUB ACTIVITY ==================== -->
+
+## `$ github_activity`
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=JarrarShahid&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&rank_icon=github" />
+### Contribution Activity
 
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=JarrarShahid&theme=tokyonight&hide_border=true" />
+<img src="https://raw.githubusercontent.com/JarrarShahid/JarrarShahid/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution snake animation"/>
 
-<br/><br/>
+<br/>
 
-<img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JarrarShahid&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+<a href="https://github.com/JarrarShahid?tab=repositories">
+<img src="https://img.shields.io/badge/Explore-Repositories-312e81?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
-<br/><br/>
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=JarrarShahid&theme=tokyo-night&hide_border=true&area=true" />
-
-</div>
-
----
-
-<!-- ==================== TROPHIES ==================== -->
-
-## `$ achievements`
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=JarrarShahid&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1&column=6" width="100%" />
+<a href="https://github.com/JarrarShahid?tab=overview">
+<img src="https://img.shields.io/badge/View-Contributions-0891b2?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
 </div>
 
